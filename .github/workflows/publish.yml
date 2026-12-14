@@ -12,13 +12,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Baixar wheels testados (Python 3.10)
+      - name: Baixar wheels pure-python testados (Python 3.10)
         run: |
           mkdir -p wheels-dist
-          python3 -m pip download --no-deps --only-binary=:all: \
+          python3 -m pip download --only-binary=:all: \
             --python-version 3.10 --platform any \
             -d wheels-dist \
-            flask pandas openpyxl qrcode pyyaml tabulate tqdm || true
+            flask openpyxl qrcode pyyaml tabulate tqdm
           ls -la wheels-dist
 
       - name: Publicar na Release "wheels"
