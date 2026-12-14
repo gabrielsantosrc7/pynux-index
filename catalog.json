@@ -1,0 +1,19 @@
+{
+  "format": "pynux-index",
+  "version": 1,
+  "python": "3.10",
+  "packages": [
+    {"name": "matplotlib", "version": "embutido", "description": "Gráficos 2D (exemplo e notebooks). Já vem no APK.", "embedded": true},
+    {"name": "numpy", "version": "embutido", "description": "Arrays e matemática numérica. Já vem no APK.", "embedded": true},
+    {"name": "pillow", "version": "embutido", "description": "Imagens (PIL). Já vem no APK.", "embedded": true},
+    {"name": "requests", "version": "embutido", "description": "HTTP simples. Já vem no APK.", "embedded": true},
+    {"name": "beautifulsoup4", "version": "embutido", "description": "Parse de HTML/XML. Já vem no APK.", "embedded": true},
+    {"name": "flask", "version": "", "description": "Servidor web leve para testar no celular.", "embedded": false},
+    {"name": "pandas", "version": "", "description": "Tabelas e análise de dados.", "embedded": false},
+    {"name": "openpyxl", "version": "", "description": "Ler e escrever planilhas Excel .xlsx.", "embedded": false},
+    {"name": "qrcode", "version": "", "description": "Gerar QR codes.", "embedded": false},
+    {"name": "pyyaml", "version": "", "description": "Ler e escrever YAML.", "embedded": false},
+    {"name": "tabulate", "version": "", "description": "Tabelas de texto formatadas.", "embedded": false},
+    {"name": "tqdm", "version": "", "description": "Barras de progresso no terminal.", "embedded": false}
+  ]
+}
