@@ -6,23 +6,23 @@
     {
       "name": "matplotlib",
       "category": "Dados e gráficos",
-      "version": "embutido",
-      "description": "Gráficos 2D (exemplo e notebooks). Já vem no APK.",
-      "embedded": true
+      "version": "",
+      "description": "Gráficos 2D (exemplo e notebooks).",
+      "embedded": false
     },
     {
       "name": "numpy",
       "category": "Dados e gráficos",
-      "version": "embutido",
-      "description": "Arrays e matemática numérica. Já vem no APK.",
-      "embedded": true
+      "version": "",
+      "description": "Arrays e matemática numérica.",
+      "embedded": false
     },
     {
       "name": "pillow",
       "category": "Dados e gráficos",
-      "version": "embutido",
-      "description": "Imagens (PIL): abrir, editar, salvar. Já vem no APK.",
-      "embedded": true
+      "version": "",
+      "description": "Imagens (PIL): abrir, editar, salvar.",
+      "embedded": false
     },
     {
       "name": "pandas",
