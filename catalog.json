@@ -3,17 +3,229 @@
   "version": 1,
   "python": "3.10",
   "packages": [
-    {"name": "matplotlib", "version": "embutido", "description": "Gráficos 2D (exemplo e notebooks). Já vem no APK.", "embedded": true},
-    {"name": "numpy", "version": "embutido", "description": "Arrays e matemática numérica. Já vem no APK.", "embedded": true},
-    {"name": "pillow", "version": "embutido", "description": "Imagens (PIL). Já vem no APK.", "embedded": true},
-    {"name": "requests", "version": "embutido", "description": "HTTP simples. Já vem no APK.", "embedded": true},
-    {"name": "beautifulsoup4", "version": "embutido", "description": "Parse de HTML/XML. Já vem no APK.", "embedded": true},
-    {"name": "flask", "version": "", "description": "Servidor web leve para testar no celular.", "embedded": false},
-    {"name": "pandas", "version": "", "description": "Tabelas e análise de dados.", "embedded": false},
-    {"name": "openpyxl", "version": "", "description": "Ler e escrever planilhas Excel .xlsx.", "embedded": false},
-    {"name": "qrcode", "version": "", "description": "Gerar QR codes.", "embedded": false},
-    {"name": "pyyaml", "version": "", "description": "Ler e escrever YAML.", "embedded": false},
-    {"name": "tabulate", "version": "", "description": "Tabelas de texto formatadas.", "embedded": false},
-    {"name": "tqdm", "version": "", "description": "Barras de progresso no terminal.", "embedded": false}
+    {
+      "name": "matplotlib",
+      "category": "Dados e gráficos",
+      "version": "embutido",
+      "description": "Gráficos 2D (exemplo e notebooks). Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "numpy",
+      "category": "Dados e gráficos",
+      "version": "embutido",
+      "description": "Arrays e matemática numérica. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "pillow",
+      "category": "Dados e gráficos",
+      "version": "embutido",
+      "description": "Imagens (PIL): abrir, editar, salvar. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "pandas",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Tabelas e análise de dados.",
+      "embedded": false
+    },
+    {
+      "name": "openpyxl",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Ler e escrever planilhas Excel .xlsx.",
+      "embedded": false
+    },
+    {
+      "name": "requests",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "HTTP simples. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "beautifulsoup4",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Parse de HTML/XML. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "flask",
+      "category": "Web e rede",
+      "version": "",
+      "description": "Servidor web leve para testar no celular.",
+      "embedded": false
+    },
+    {
+      "name": "httpx",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Cliente HTTP moderno, sync e async. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "websocket-client",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Cliente WebSocket. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "cloudscraper",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Requisições que passam por proteções comuns. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "fake-useragent",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "User-Agents reais de navegadores. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "dnspython",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Consultas DNS. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "pysocks",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Proxy SOCKS para requests/urllib. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "cryptography",
+      "category": "Segurança",
+      "version": "embutido",
+      "description": "Criptografia moderna (AES, RSA, Fernet). Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "pycryptodome",
+      "category": "Segurança",
+      "version": "embutido",
+      "description": "Cifras e hashes (Crypto). Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "pyjwt",
+      "category": "Segurança",
+      "version": "embutido",
+      "description": "Tokens JWT. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "jwcrypto",
+      "category": "Segurança",
+      "version": "embutido",
+      "description": "JWK/JWS/JWE. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "rich",
+      "category": "Terminal e texto",
+      "version": "embutido",
+      "description": "Texto colorido, tabelas e painéis no terminal. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "colorama",
+      "category": "Terminal e texto",
+      "version": "embutido",
+      "description": "Cores ANSI no terminal. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "tabulate",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "Tabelas de texto formatadas.",
+      "embedded": false
+    },
+    {
+      "name": "tqdm",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "Barras de progresso.",
+      "embedded": false
+    },
+    {
+      "name": "pyyaml",
+      "category": "Arquivos e dados",
+      "version": "",
+      "description": "Ler e escrever YAML.",
+      "embedded": false
+    },
+    {
+      "name": "qrcode",
+      "category": "Arquivos e dados",
+      "version": "",
+      "description": "Gerar QR codes.",
+      "embedded": false
+    },
+    {
+      "name": "protobuf",
+      "category": "Arquivos e dados",
+      "version": "embutido",
+      "description": "Protocol Buffers. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "dulwich",
+      "category": "Desenvolvimento",
+      "version": "embutido",
+      "description": "Git em Python puro (clone/commit/push/pull). Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "jedi",
+      "category": "Desenvolvimento",
+      "version": "embutido",
+      "description": "Autocomplete e análise de código. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "parso",
+      "category": "Desenvolvimento",
+      "version": "embutido",
+      "description": "Parser Python usado pelo Jedi. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "six",
+      "category": "Desenvolvimento",
+      "version": "embutido",
+      "description": "Compatibilidade Python 2/3 (dependência comum). Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "stem",
+      "category": "Desenvolvimento",
+      "version": "embutido",
+      "description": "Controle do Tor. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "urllib3",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Cliente HTTP base do requests. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "certifi",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Certificados CA atualizados. Já vem no APK.",
+      "embedded": true
+    }
   ]
 }
