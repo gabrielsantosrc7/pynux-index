@@ -4,157 +4,59 @@
   "python": "3.10",
   "packages": [
     {
-      "name": "matplotlib",
-      "category": "Dados e gráficos",
+      "name": "arrow",
+      "category": "Arquivos e dados",
       "version": "",
-      "description": "Gráficos 2D (exemplo e notebooks).",
+      "description": "Datas e horas amigáveis.",
       "embedded": false
     },
     {
-      "name": "numpy",
-      "category": "Dados e gráficos",
+      "name": "csvkit",
+      "category": "Arquivos e dados",
       "version": "",
-      "description": "Arrays e matemática numérica.",
+      "description": "Ferramentas CSV.",
       "embedded": false
     },
     {
-      "name": "pillow",
-      "category": "Dados e gráficos",
+      "name": "pendulum",
+      "category": "Arquivos e dados",
       "version": "",
-      "description": "Imagens (PIL): abrir, editar, salvar.",
+      "description": "Datas e fusos horários.",
       "embedded": false
     },
     {
-      "name": "pandas",
-      "category": "Dados e gráficos",
+      "name": "protobuf",
+      "category": "Arquivos e dados",
+      "version": "embutido",
+      "description": "Protocol Buffers. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "pypdf",
+      "category": "Arquivos e dados",
       "version": "",
-      "description": "Tabelas e análise de dados.",
+      "description": "Ler/editar PDF.",
       "embedded": false
     },
     {
-      "name": "openpyxl",
-      "category": "Dados e gráficos",
+      "name": "python-docx",
+      "category": "Arquivos e dados",
       "version": "",
-      "description": "Ler e escrever planilhas Excel .xlsx.",
+      "description": "Documentos Word .docx.",
       "embedded": false
     },
     {
-      "name": "requests",
-      "category": "Web e rede",
-      "version": "embutido",
-      "description": "HTTP simples. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "beautifulsoup4",
-      "category": "Web e rede",
-      "version": "embutido",
-      "description": "Parse de HTML/XML. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "flask",
-      "category": "Web e rede",
+      "name": "python-dotenv",
+      "category": "Arquivos e dados",
       "version": "",
-      "description": "Servidor web leve para testar no celular.",
+      "description": "Variáveis de ambiente via .env.",
       "embedded": false
     },
     {
-      "name": "httpx",
-      "category": "Web e rede",
-      "version": "embutido",
-      "description": "Cliente HTTP moderno, sync e async. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "websocket-client",
-      "category": "Web e rede",
-      "version": "embutido",
-      "description": "Cliente WebSocket. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "cloudscraper",
-      "category": "Web e rede",
-      "version": "embutido",
-      "description": "Requisições que passam por proteções comuns. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "fake-useragent",
-      "category": "Web e rede",
-      "version": "embutido",
-      "description": "User-Agents reais de navegadores. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "dnspython",
-      "category": "Web e rede",
-      "version": "embutido",
-      "description": "Consultas DNS. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "pysocks",
-      "category": "Web e rede",
-      "version": "embutido",
-      "description": "Proxy SOCKS para requests/urllib. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "cryptography",
-      "category": "Segurança",
-      "version": "embutido",
-      "description": "Criptografia moderna (AES, RSA, Fernet). Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "pycryptodome",
-      "category": "Segurança",
-      "version": "embutido",
-      "description": "Cifras e hashes (Crypto). Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "pyjwt",
-      "category": "Segurança",
-      "version": "embutido",
-      "description": "Tokens JWT. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "jwcrypto",
-      "category": "Segurança",
-      "version": "embutido",
-      "description": "JWK/JWS/JWE. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "rich",
-      "category": "Terminal e texto",
-      "version": "embutido",
-      "description": "Texto colorido, tabelas e painéis no terminal. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "colorama",
-      "category": "Terminal e texto",
-      "version": "embutido",
-      "description": "Cores ANSI no terminal. Já vem no APK.",
-      "embedded": true
-    },
-    {
-      "name": "tabulate",
-      "category": "Terminal e texto",
+      "name": "python-pptx",
+      "category": "Arquivos e dados",
       "version": "",
-      "description": "Tabelas de texto formatadas.",
-      "embedded": false
-    },
-    {
-      "name": "tqdm",
-      "category": "Terminal e texto",
-      "version": "",
-      "description": "Barras de progresso.",
+      "description": "Apresentações PowerPoint.",
       "embedded": false
     },
     {
@@ -172,11 +74,200 @@
       "embedded": false
     },
     {
-      "name": "protobuf",
+      "name": "reportlab",
       "category": "Arquivos e dados",
-      "version": "embutido",
-      "description": "Protocol Buffers. Já vem no APK.",
-      "embedded": true
+      "version": "",
+      "description": "Gerar PDF.",
+      "embedded": false
+    },
+    {
+      "name": "toml",
+      "category": "Arquivos e dados",
+      "version": "",
+      "description": "Ler/escrever TOML.",
+      "embedded": false
+    },
+    {
+      "name": "xlrd",
+      "category": "Arquivos e dados",
+      "version": "",
+      "description": "Ler Excel antigo .xls.",
+      "embedded": false
+    },
+    {
+      "name": "xmltodict",
+      "category": "Arquivos e dados",
+      "version": "",
+      "description": "XML como dict.",
+      "embedded": false
+    },
+    {
+      "name": "apscheduler",
+      "category": "Automação",
+      "version": "",
+      "description": "Agendador avançado.",
+      "embedded": false
+    },
+    {
+      "name": "keyboard",
+      "category": "Automação",
+      "version": "",
+      "description": "Teclado global (desktop).",
+      "embedded": false
+    },
+    {
+      "name": "schedule",
+      "category": "Automação",
+      "version": "",
+      "description": "Agendar tarefas em Python.",
+      "embedded": false
+    },
+    {
+      "name": "peewee",
+      "category": "Banco de dados",
+      "version": "",
+      "description": "ORM leve.",
+      "embedded": false
+    },
+    {
+      "name": "redis",
+      "category": "Banco de dados",
+      "version": "",
+      "description": "Cliente Redis.",
+      "embedded": false
+    },
+    {
+      "name": "sqlalchemy",
+      "category": "Banco de dados",
+      "version": "",
+      "description": "ORM e SQL toolkit.",
+      "embedded": false
+    },
+    {
+      "name": "boto3",
+      "category": "Cloud",
+      "version": "",
+      "description": "AWS SDK.",
+      "embedded": false
+    },
+    {
+      "name": "firebase-admin",
+      "category": "Cloud",
+      "version": "",
+      "description": "Firebase Admin SDK.",
+      "embedded": false
+    },
+    {
+      "name": "google-cloud-storage",
+      "category": "Cloud",
+      "version": "",
+      "description": "Google Cloud Storage.",
+      "embedded": false
+    },
+    {
+      "name": "bokeh",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Visualização interativa.",
+      "embedded": false
+    },
+    {
+      "name": "matplotlib",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Gráficos 2D (exemplo e notebooks).",
+      "embedded": false
+    },
+    {
+      "name": "networkx",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Grafos e redes.",
+      "embedded": false
+    },
+    {
+      "name": "numpy",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Arrays e matemática numérica.",
+      "embedded": false
+    },
+    {
+      "name": "openpyxl",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Ler e escrever planilhas Excel .xlsx.",
+      "embedded": false
+    },
+    {
+      "name": "pandas",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Tabelas e análise de dados.",
+      "embedded": false
+    },
+    {
+      "name": "pillow",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Imagens (PIL): abrir, editar, salvar.",
+      "embedded": false
+    },
+    {
+      "name": "plotly",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Gráficos interativos.",
+      "embedded": false
+    },
+    {
+      "name": "seaborn",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Gráficos estatísticos.",
+      "embedded": false
+    },
+    {
+      "name": "sympy",
+      "category": "Dados e gráficos",
+      "version": "",
+      "description": "Matemática simbólica.",
+      "embedded": false
+    },
+    {
+      "name": "attrs",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Classes sem boilerplate.",
+      "embedded": false
+    },
+    {
+      "name": "autopep8",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Formatar PEP8.",
+      "embedded": false
+    },
+    {
+      "name": "black",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Formatador de código.",
+      "embedded": false
+    },
+    {
+      "name": "coverage",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Cobertura de testes.",
+      "embedded": false
+    },
+    {
+      "name": "dataclasses-json",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "JSON para dataclasses.",
+      "embedded": false
     },
     {
       "name": "dulwich",
@@ -186,6 +277,41 @@
       "embedded": true
     },
     {
+      "name": "factory-boy",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Factories para testes.",
+      "embedded": false
+    },
+    {
+      "name": "faker",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Dados falsos para testes.",
+      "embedded": false
+    },
+    {
+      "name": "flake8",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Linter.",
+      "embedded": false
+    },
+    {
+      "name": "ipython",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Shell interativo avançado.",
+      "embedded": false
+    },
+    {
+      "name": "isort",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Ordenar imports.",
+      "embedded": false
+    },
+    {
       "name": "jedi",
       "category": "Desenvolvimento",
       "version": "embutido",
@@ -193,11 +319,53 @@
       "embedded": true
     },
     {
+      "name": "marshmallow",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Serialização/validação.",
+      "embedded": false
+    },
+    {
+      "name": "mypy",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Checagem de tipos.",
+      "embedded": false
+    },
+    {
       "name": "parso",
       "category": "Desenvolvimento",
       "version": "embutido",
       "description": "Parser Python usado pelo Jedi. Já vem no APK.",
       "embedded": true
+    },
+    {
+      "name": "pydantic",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Validação de dados com tipos.",
+      "embedded": false
+    },
+    {
+      "name": "pylint",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Análise de código.",
+      "embedded": false
+    },
+    {
+      "name": "pytest",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Testes automatizados.",
+      "embedded": false
+    },
+    {
+      "name": "rope",
+      "category": "Desenvolvimento",
+      "version": "",
+      "description": "Refatoração Python.",
+      "embedded": false
     },
     {
       "name": "six",
@@ -214,10 +382,283 @@
       "embedded": true
     },
     {
-      "name": "urllib3",
+      "name": "anthropic",
+      "category": "IA e texto",
+      "version": "",
+      "description": "Cliente oficial Anthropic.",
+      "embedded": false
+    },
+    {
+      "name": "langchain",
+      "category": "IA e texto",
+      "version": "",
+      "description": "Apps com LLM.",
+      "embedded": false
+    },
+    {
+      "name": "nltk",
+      "category": "IA e texto",
+      "version": "",
+      "description": "Processamento de linguagem natural.",
+      "embedded": false
+    },
+    {
+      "name": "openai",
+      "category": "IA e texto",
+      "version": "",
+      "description": "Cliente oficial OpenAI.",
+      "embedded": false
+    },
+    {
+      "name": "transformers",
+      "category": "IA e texto",
+      "version": "",
+      "description": "Modelos de IA (Hugging Face).",
+      "embedded": false
+    },
+    {
+      "name": "arcade",
+      "category": "Jogos",
+      "version": "",
+      "description": "Jogos 2D modernos.",
+      "embedded": false
+    },
+    {
+      "name": "discord.py",
+      "category": "Mensagens",
+      "version": "",
+      "description": "Bots Discord.",
+      "embedded": false
+    },
+    {
+      "name": "pyrogram",
+      "category": "Mensagens",
+      "version": "",
+      "description": "Cliente Telegram (MTProto).",
+      "embedded": false
+    },
+    {
+      "name": "python-telegram-bot",
+      "category": "Mensagens",
+      "version": "",
+      "description": "Bots Telegram.",
+      "embedded": false
+    },
+    {
+      "name": "sendgrid",
+      "category": "Mensagens",
+      "version": "",
+      "description": "E-mail SendGrid.",
+      "embedded": false
+    },
+    {
+      "name": "telethon",
+      "category": "Mensagens",
+      "version": "",
+      "description": "Cliente Telegram.",
+      "embedded": false
+    },
+    {
+      "name": "twilio",
+      "category": "Mensagens",
+      "version": "",
+      "description": "SMS e chamadas Twilio.",
+      "embedded": false
+    },
+    {
+      "name": "moviepy",
+      "category": "Mídia",
+      "version": "",
+      "description": "Edição de vídeo.",
+      "embedded": false
+    },
+    {
+      "name": "mutagen",
+      "category": "Mídia",
+      "version": "",
+      "description": "Metadados de áudio.",
+      "embedded": false
+    },
+    {
+      "name": "pydub",
+      "category": "Mídia",
+      "version": "",
+      "description": "Áudio simples.",
+      "embedded": false
+    },
+    {
+      "name": "pytube",
+      "category": "Mídia",
+      "version": "",
+      "description": "Baixar vídeos do YouTube.",
+      "embedded": false
+    },
+    {
+      "name": "spotipy",
+      "category": "Mídia",
+      "version": "",
+      "description": "API do Spotify.",
+      "embedded": false
+    },
+    {
+      "name": "yt-dlp",
+      "category": "Mídia",
+      "version": "",
+      "description": "Baixar vídeos de vários sites.",
+      "embedded": false
+    },
+    {
+      "name": "mercadopago",
+      "category": "Pagamentos",
+      "version": "",
+      "description": "Mercado Pago SDK.",
+      "embedded": false
+    },
+    {
+      "name": "stripe",
+      "category": "Pagamentos",
+      "version": "",
+      "description": "Pagamentos Stripe.",
+      "embedded": false
+    },
+    {
+      "name": "cryptography",
+      "category": "Segurança",
+      "version": "embutido",
+      "description": "Criptografia moderna (AES, RSA, Fernet). Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "itsdangerous",
+      "category": "Segurança",
+      "version": "",
+      "description": "Assinatura de dados.",
+      "embedded": false
+    },
+    {
+      "name": "jwcrypto",
+      "category": "Segurança",
+      "version": "embutido",
+      "description": "JWK/JWS/JWE. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "oauthlib",
+      "category": "Segurança",
+      "version": "",
+      "description": "OAuth.",
+      "embedded": false
+    },
+    {
+      "name": "passlib",
+      "category": "Segurança",
+      "version": "",
+      "description": "Hash de senhas.",
+      "embedded": false
+    },
+    {
+      "name": "pycryptodome",
+      "category": "Segurança",
+      "version": "embutido",
+      "description": "Cifras e hashes (Crypto). Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "pyjwt",
+      "category": "Segurança",
+      "version": "embutido",
+      "description": "Tokens JWT. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "pyotp",
+      "category": "Segurança",
+      "version": "",
+      "description": "Códigos 2FA (TOTP).",
+      "embedded": false
+    },
+    {
+      "name": "requests-oauthlib",
+      "category": "Segurança",
+      "version": "",
+      "description": "OAuth com requests.",
+      "embedded": false
+    },
+    {
+      "name": "click",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "CLI com decorators.",
+      "embedded": false
+    },
+    {
+      "name": "colorama",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "Cores ANSI no terminal.",
+      "embedded": false
+    },
+    {
+      "name": "humanize",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "Números legíveis para humanos.",
+      "embedded": false
+    },
+    {
+      "name": "loguru",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "Logging simples.",
+      "embedded": false
+    },
+    {
+      "name": "rich",
+      "category": "Terminal e texto",
+      "version": "embutido",
+      "description": "Texto colorido, tabelas e painéis no terminal. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "tabulate",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "Tabelas de texto formatadas.",
+      "embedded": false
+    },
+    {
+      "name": "termcolor",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "Texto colorido simples.",
+      "embedded": false
+    },
+    {
+      "name": "tqdm",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "Barras de progresso.",
+      "embedded": false
+    },
+    {
+      "name": "typer",
+      "category": "Terminal e texto",
+      "version": "",
+      "description": "CLI moderna com tipos.",
+      "embedded": false
+    },
+    {
+      "name": "aiohttp",
+      "category": "Web e rede",
+      "version": "",
+      "description": "Cliente/servidor HTTP assíncrono.",
+      "embedded": false
+    },
+    {
+      "name": "beautifulsoup4",
       "category": "Web e rede",
       "version": "embutido",
-      "description": "Cliente HTTP base do requests. Já vem no APK.",
+      "description": "Parse de HTML/XML. Já vem no APK.",
       "embedded": true
     },
     {
@@ -226,6 +667,132 @@
       "version": "embutido",
       "description": "Certificados CA atualizados. Já vem no APK.",
       "embedded": true
+    },
+    {
+      "name": "cloudscraper",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Requisições que passam por proteções comuns. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "django",
+      "category": "Web e rede",
+      "version": "",
+      "description": "Framework web completo.",
+      "embedded": false
+    },
+    {
+      "name": "dnspython",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Consultas DNS. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "fabric",
+      "category": "Web e rede",
+      "version": "",
+      "description": "Deploy via SSH.",
+      "embedded": false
+    },
+    {
+      "name": "fake-useragent",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "User-Agents reais de navegadores. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "fastapi",
+      "category": "Web e rede",
+      "version": "",
+      "description": "API web moderna com tipos.",
+      "embedded": false
+    },
+    {
+      "name": "flask",
+      "category": "Web e rede",
+      "version": "",
+      "description": "Servidor web leve para testar no celular.",
+      "embedded": false
+    },
+    {
+      "name": "httpx",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Cliente HTTP moderno, sync e async. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "jinja2",
+      "category": "Web e rede",
+      "version": "",
+      "description": "Templates HTML/texto.",
+      "embedded": false
+    },
+    {
+      "name": "paramiko",
+      "category": "Web e rede",
+      "version": "",
+      "description": "SSH em Python.",
+      "embedded": false
+    },
+    {
+      "name": "pysocks",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Proxy SOCKS para requests/urllib. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "requests",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "HTTP simples. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "scrapy",
+      "category": "Web e rede",
+      "version": "",
+      "description": "Web scraping profissional.",
+      "embedded": false
+    },
+    {
+      "name": "selenium",
+      "category": "Web e rede",
+      "version": "",
+      "description": "Automação de navegador.",
+      "embedded": false
+    },
+    {
+      "name": "urllib3",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Cliente HTTP base do requests. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "uvicorn",
+      "category": "Web e rede",
+      "version": "",
+      "description": "Servidor ASGI.",
+      "embedded": false
+    },
+    {
+      "name": "websocket-client",
+      "category": "Web e rede",
+      "version": "embutido",
+      "description": "Cliente WebSocket. Já vem no APK.",
+      "embedded": true
+    },
+    {
+      "name": "websockets",
+      "category": "Web e rede",
+      "version": "",
+      "description": "WebSocket assíncrono.",
+      "embedded": false
     }
   ]
 }
